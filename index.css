@@ -1,0 +1,28 @@
+/* Write your code here. */
+.container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/congrats-card-bg.png');
+  height: 100vh;
+  
+}
+.heading {
+  text-align: center;
+  padding-top: 200px;
+  font-size: 100px;
+}
+.mini-card {
+  background-color: #cffafe;
+  head: #0f172a;
+  para: #1e293b;
+  text-align: center;
+  margin: 150px;
+  /* padding: 20px; */
+  /* height: 50vh; */
+  padding-top: 50px;
+  /* border:10px;
+  height:80vh;
+  display: flex;
+  direction:column ; */
+}
+.image {
+  width: 100px;
+}
